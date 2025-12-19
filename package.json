@@ -1,0 +1,11 @@
+{
+  "name": "the-weird-the-subtle-and-the-powerful-in-javascript",
+  "version": "1.0.0",
+  "description": "Complete companion source code for 'The Weird, the Subtle, and the Powerful in JavaScript' by Laurence Svekis.",
+  "type": "module",
+  "author": "Laurence Svekis",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
